@@ -21,6 +21,10 @@ Sparkle verifies both the feed and update archives before installation. The feed
 
 The update service uses HTTPS to check this public channel and fetch a selected application archive. Controller reports and calibration profiles are not included in update requests. Saved profiles remain in Application Support. From build 17.3, the guarded update-restart path also reviews unsaved Mapping Studio profiles and VMU artwork/animations, alongside input recordings and specified active operations. Save VMU/mapping work manually before updating from build 17.2. This is not a general Quit or crash-recovery mechanism.
 
+## Studio environment
+
+Build 17.4 brings the MiSTer SDCard Studio visual family to Controller Studio: a demoscene header, native Light/Dark surfaces, rounded task cards and four navigation groups. All eighteen workspaces remain available, with User manual and Updates quick actions. The five offline manuals are revision 0.17-r4.
+
 ## Documentation and notices
 
 Complete offline manuals are included in English, Portuguese (Portugal), Spanish, French and German. Third-party license notices, including Sparkle's license, are included in the application bundle. Release notes and repository documentation are in English.
