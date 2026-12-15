@@ -6,24 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.ultimatemister.controllerstudio</sparkle:bundleIdentifier>
         <item>
             <title>0.17.0</title>
-            <pubDate>Tue, 15 Dec 2026 20:48:15 +0000</pubDate>
+            <pubDate>Tue, 15 Dec 2026 20:55:30 +0000</pubDate>
             <link>https://ultimatemister.com/tutorials/ultimate-controller-studio-mac-user-manual/</link>
             <sparkle:channel>preview</sparkle:channel>
-            <sparkle:version>17.7</sparkle:version>
+            <sparkle:version>17.8</sparkle:version>
             <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.7 preview
-- Visual Tester replaces the Raphnet-only navigation label.
-- Auto selects native Raphnet for the supported dual GC/N64 adapter (289B:0063); other selected controllers use generic USB/Bluetooth HID visual layouts and explicit calibration.
-- Manual engine selection; Simulation remains read-only/generated input.
-- Visual Profiles retains the existing calibration and local mapping tools.
-- Raphnet HD artwork, live diagnostics, rumble and firmware preparation remain accessible on the native engine. Firmware writing remains locked.
+            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.8 preview
+- Firmware Studio under Adapters now hosts the Bliss-Box firmware planning engine and the native Raphnet XTREME identification/HEX inspection workspace.
+- Visual Tester focuses on controller input, HD artwork and supported rumble. Firmware tools moved to Adapters.
+- Supported Raphnet adapter ID suggests its firmware tab; Simulation does not perform real Raphnet identification.
+- Firmware writing remains locked pending physical DFU and recovery qualification.
 ]]></description>
-            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.7/UltimateControllerStudio-0.17.0-build17.7-arm64.zip" length="5223066" type="application/octet-stream" sparkle:edSignature="pjzyhYvOplV1oi/T1cYQaWkIbBEeV1aAmwib4SRvITtshxzYjIbKjEAiGj/SOGQlEMfxFgfQuARQUOJY9+FQBA=="></enclosure>
+            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.8/UltimateControllerStudio-0.17.0-build17.8-arm64.zip" length="5225541" type="application/octet-stream" sparkle:edSignature="fkzV3BFog6iqKOyoeAo6KhasHozkfdY04dyYMMOO6dGAW+l9ElL73otAkwHfI2g4UUBgfkM+dZE1qs7mXY4eAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uVrBT+Wj1R0gY1ciDODhDKN4OEyzNPgt4C/ATnaZhTWyLJhHNY0tUY2IrvIOmfitAzZQJlZHWU3dxiK09wjhAw==
-length: 2145
+edSignature: Vh4Y2of9UWI8/cPo4UdSnCi7IYxqrhB/71nPi2f63wb1fdt/TPKbRm7idJArL+3GRw0S8tipZ2Xcdv3LmP0+BQ==
+length: 2075
 -->
