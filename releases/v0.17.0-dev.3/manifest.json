@@ -1,0 +1,40 @@
+{
+  "version": "0.17.0",
+  "build": "17.3",
+  "channel": "preview",
+  "bundleIdentifier": "com.ultimatemister.controllerstudio",
+  "sparkleVersion": "2.11.0",
+  "architecture": "arm64",
+  "minimumMacOS": "13.0",
+  "signing": "Apple Development; hardened runtime; not notarized",
+  "sourceRepositoryPrivate": true,
+  "feedURL": "https://raw.githubusercontent.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/main/preview/appcast.xml",
+  "releaseURL": "https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/tag/v0.17.0-dev.3",
+  "assets": [
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 405,
+      "sha256": "ad7a0fb08b0289198f7872e75c28cbc0aff9e0feea1c8720ec1cae536b12f699"
+    },
+    {
+      "name": "UltimateControllerStudio-0.17.0-build17.3-arm64.zip",
+      "size": 4056164,
+      "sha256": "79529b3e0c170c4b028df0c93e0b4e5c3f50318caf12102b68122ba8585820c2"
+    },
+    {
+      "name": "UltimateControllerStudio-0.17.0-build17.3-preview-arm64.dmg",
+      "size": 4466768,
+      "sha256": "9fdf2c62e191e8d3f5c6236a006545c763fcb973ae71e9ff2576102595d1fbbf"
+    },
+    {
+      "name": "appcast.xml",
+      "size": 3516,
+      "sha256": "4056d62b9a14a3a74a84278d3ed9547b93f7ba272ad3159f6a49e5a8803b97a5"
+    },
+    {
+      "name": "release-notes.md",
+      "size": 1819,
+      "sha256": "059c75df0c80e73d8eb5568cc98cee4b5cb5aef5ed622e87d562ec39bfeef4e2"
+    }
+  ]
+}
