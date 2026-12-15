@@ -1,0 +1,4 @@
+51be41391a18981ec8318b07007c009cd387a003fbbf554b5726dd3df497f7b7  UltimateControllerStudio-0.17.0-build17.4-arm64.zip
+4e82f73ef6aec2036f3cdb7fcc12f0688ae1c439461b9cd5ccb4aeedf7a60433  UltimateControllerStudio-0.17.0-build17.4-preview-arm64.dmg
+06fd020cccf8c7b1887bb4d631d94e7726596a3c89f4450f1137626c04b6ef17  appcast.xml
+902923c36c5622c3b7b6fd9bbda7e87d76ce33f4843d8cf29562a578f03d0314  release-notes.md
