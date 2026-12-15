@@ -6,23 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.ultimatemister.controllerstudio</sparkle:bundleIdentifier>
         <item>
             <title>0.17.0</title>
-            <pubDate>Tue, 15 Dec 2026 20:34:26 +0000</pubDate>
+            <pubDate>Tue, 15 Dec 2026 20:48:15 +0000</pubDate>
             <link>https://ultimatemister.com/tutorials/ultimate-controller-studio-mac-user-manual/</link>
             <sparkle:channel>preview</sparkle:channel>
-            <sparkle:version>17.6</sparkle:version>
+            <sparkle:version>17.7</sparkle:version>
             <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.6 preview
-- New original HD vector N64 and GameCube controller artwork with live button, stick and trigger feedback.
-- Native Raphnet Firmware XTREME workspace: live management version and signature, local Intel HEX validation and original recovery SHA-256 comparison.
-- Firmware writes remain locked until physical DFU and recovery qualification. No adapter firmware is changed by installing this application.
-- Signed Sparkle preview, prior tools and five offline manuals preserved.
+            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.7 preview
+- Visual Tester replaces the Raphnet-only navigation label.
+- Auto selects native Raphnet for the supported dual GC/N64 adapter (289B:0063); other selected controllers use generic USB/Bluetooth HID visual layouts and explicit calibration.
+- Manual engine selection; Simulation remains read-only/generated input.
+- Visual Profiles retains the existing calibration and local mapping tools.
+- Raphnet HD artwork, live diagnostics, rumble and firmware preparation remain accessible on the native engine. Firmware writing remains locked.
 ]]></description>
-            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.6/UltimateControllerStudio-0.17.0-build17.6-arm64.zip" length="5216192" type="application/octet-stream" sparkle:edSignature="Yw+il+2HiBpiCw55P6cqoyi5QRn3zLImUp6DxXDI/mumcnYGTnb0jbbIXEKlOamgcwoEWLtREIQAW9BLNAJQCA=="></enclosure>
+            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.7/UltimateControllerStudio-0.17.0-build17.7-arm64.zip" length="5223066" type="application/octet-stream" sparkle:edSignature="pjzyhYvOplV1oi/T1cYQaWkIbBEeV1aAmwib4SRvITtshxzYjIbKjEAiGj/SOGQlEMfxFgfQuARQUOJY9+FQBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lczYOjfCeY7e0bp8pp0gULlvNYlxpSThJ7rEEFib5i3c4VDJtpTIko6dKluykqcSpAE3EpnUqfc9MN02LaXkDQ==
-length: 2087
+edSignature: uVrBT+Wj1R0gY1ciDODhDKN4OEyzNPgt4C/ATnaZhTWyLJhHNY0tUY2IrvIOmfitAzZQJlZHWU3dxiK09wjhAw==
+length: 2145
 -->
