@@ -6,43 +6,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.ultimatemister.controllerstudio</sparkle:bundleIdentifier>
         <item>
             <title>0.17.0</title>
-            <pubDate>Tue, 15 Dec 2026 18:59:46 +0000</pubDate>
+            <pubDate>Tue, 15 Dec 2026 20:18:35 +0000</pubDate>
             <link>https://ultimatemister.com/tutorials/ultimate-controller-studio-mac-user-manual/</link>
             <sparkle:channel>preview</sparkle:channel>
-            <sparkle:version>17.4</sparkle:version>
+            <sparkle:version>17.5</sparkle:version>
             <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.4
+            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.5 preview
 
-Development preview for Apple silicon Macs, macOS 13 or later.
+- Native Raphnet Tester in Controllers, for one Dual GC/N64 USB adapter running firmware 3.6.1.
+- Original Controller Lab N64 and GameCube artwork with individual button highlights and stick markers; GameCube C-stick and trigger levels.
+- Explicit bounded ON/OFF vibration test; N64 requires an actual Rumble Pak. Acknowledgment is not proof of vibration.
+- New original demoscene-style macOS application icon.
+- Previous tools, profiles, five offline manuals and signed Sparkle 2.11.0 preview configuration preserved.
+- No firmware updates, EEPROM, configuration or accessory-memory writes introduced. Unofficial experimental firmware is a separate project and is not included.
 
-## A Studio environment in the SDCard Studio visual family
-
-- Explore a new Overview with task cards and direct routes into the controller tools.
-- Navigate through Overview, Controllers, Adapters and Library, with all eighteen workspaces retained.
-- Use the User manual and Updates quick actions from the main navigation bar.
-- Work with rounded panels that follow macOS Light and Dark appearance, beneath a pink/cyan demoscene brand strip.
-- Read the updated complete offline manuals in English, Portuguese (Portugal), Spanish, French and German.
-
-The existing input diagnostics, local mappings, shared VMU workspace and Sparkle update protections remain available.
-
-## Moving to this build
-
-Builds 17.2 and 17.3 can receive this version through Sparkle. On build 17.2, save Mapping Studio and VMU work first: their restart guards were introduced in 17.3. Version 0.16 and the inactive build 17.1 still require one initial manual installation of a channel-enabled preview.
-
-Automatic checking and optional automatic download/installation remain available in Release Centre. The work guard applies when Sparkle requests a postponed restart; it is not autosave or general quit/crash recovery.
-
-## Development status
-
-This preview uses the existing Apple Development identity and is **not notarized by Apple**. It is not a stable release. Controller firmware, EEPROM, rumble output, native commands and physical memory-card writes remain disabled.
-
-Application source remains in the separate private repository. This public channel distributes installers, the signed feed, release notes and checksums.
+Development preview for Apple Silicon; physical button-by-button and rumble qualification remains pending. Close other Raphnet managers before starting the tester.
 ]]></description>
-            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.4/UltimateControllerStudio-0.17.0-build17.4-arm64.zip" length="4170030" type="application/octet-stream" sparkle:edSignature="0YyjYK16RTVF1TCK9uSipEWhNnj6PXsFToUJd6H4wj3c6g4m20xQDtLM7Y+8PRpGb3rsiYS2vJUEECU/B6HOBQ=="></enclosure>
+            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.5/UltimateControllerStudio-0.17.0-build17.5-arm64.zip" length="5203644" type="application/octet-stream" sparkle:edSignature="dC9RbcRoILEnar0/zwDjkwKqeEU60naAe2RTkPob1t7HrCWfFZEILL5q7FwiFPLbGcfsfdmjPJv8DxQwk9QfDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: IydwX5GdP5SAenUkZLq5ClA9ltORYVHS/5qqJu9jv9GNJ1jgOxGZdfd0XU7fcekFf3LMHrUA64v8vzeZPiZpAg==
-length: 3270
+edSignature: hZ79GSyRRYRvypyycAxrFi5ZKKbGt7vw6zajMrZxwNkQo9buK7V9z716ZvvGJ+iqdPK78pAynM+uzDQOrIpFCA==
+length: 2457
 -->
