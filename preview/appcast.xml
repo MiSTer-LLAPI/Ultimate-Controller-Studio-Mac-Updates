@@ -6,39 +6,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.ultimatemister.controllerstudio</sparkle:bundleIdentifier>
         <item>
             <title>0.17.0</title>
-            <pubDate>Tue, 15 Dec 2026 16:51:00 +0000</pubDate>
+            <pubDate>Tue, 15 Dec 2026 18:10:20 +0000</pubDate>
             <link>https://ultimatemister.com/tutorials/ultimate-controller-studio-mac-user-manual/</link>
             <sparkle:channel>preview</sparkle:channel>
-            <sparkle:version>17.2</sparkle:version>
+            <sparkle:version>17.3</sparkle:version>
             <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.2
+            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.3
 
 Development preview for Apple silicon Macs, macOS 13 or later.
 
-## Application updates
+## Protect local work during updates
 
-- Enable the signed public preview channel with Sparkle 2.11.0.
-- Check for a newer version from the application menu or Release Centre.
-- Choose automatic checking and optional automatic download/installation.
-- Preserve controller profiles and postpone restarting during recording, adapter reads, hardware qualification, resting calibration capture or while an input trace is unexported.
-- Include updated complete offline manuals in English, Portuguese (Portugal), Spanish, French and German.
+- Postpone an update restart while a Mapping Studio profile, VMU artwork/animation or input trace still needs saving.
+- See the affected work before choosing to keep working or explicitly install and restart without retaining it.
+- Keep unsaved changes protected after a cancelled or failed export, and when edits occur while an export or restart confirmation is open.
+- Save the complete VMU document with Export animation JSON. Exporting one PBM/RAW frame or wire preview does not save an entire animation.
+- Use one shared VMU workspace across main application windows.
+- Read the updated complete offline manuals in English, Portuguese (Portugal), Spanish, French and German.
 
-## Initial installation
+## Moving to this build
 
-Version 0.16 and the inactive 0.17 build 17.1 need one manual installation of this DMG. Once a channel-enabled preview is installed, later compatible previews can be obtained through the application's updater.
+Build 17.2 can receive this version through Sparkle. Save its VMU artwork and mapping profiles before installing: the new protection is available after build 17.3 starts. Version 0.16 and the inactive build 17.1 still require one initial manual installation of a channel-enabled preview.
+
+Automatic checking and optional automatic download/installation remain available in Release Centre. The new protection covers the named workspaces during updater-triggered restart; it is not automatic saving of every workspace or a general quit-recovery system.
 
 ## Development status
 
-This preview is signed with an Apple Development identity and is **not notarized by Apple**. It is not a stable release. Hardware firmware, EEPROM, rumble output, native commands and physical memory-card writes remain disabled. The update mechanism changes the Mac application, not controller firmware.
+This preview uses the existing Apple Development identity and is **not notarized by Apple**. It is not a stable release. Controller firmware, EEPROM, rumble output, native commands and physical memory-card writes remain disabled.
 
-Source code remains in a separate private repository. Only the installers, signed update feed, public release notes and checksums are distributed here.
+Application source remains in the separate private repository. This public channel distributes installers, the signed feed, release notes and checksums.
 ]]></description>
-            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.2/UltimateControllerStudio-0.17.0-build17.2-arm64.zip" length="4005545" type="application/octet-stream" sparkle:edSignature="7YIVajCUbAIkNRtuAlSMNDlopXk1WrmrQMI6/obZ5tV0kjEugEAg28psfpRw44Eh/HE10tva2YFOommO3G2FBQ=="></enclosure>
+            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.3/UltimateControllerStudio-0.17.0-build17.3-arm64.zip" length="4056164" type="application/octet-stream" sparkle:edSignature="sV9uimZ/P/b0WjavxQLwRSbBVKiJMAPj8lRn9bFtXlyJUqmscSuJqRSkBoWPmU714N0zTiwUCGmO6ePmb/4WAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rmiFSImjDCZR+xXIAiLKY+DoAXTrYn7dP62Bmu6S/Rw/KSF7oQV8kXNEx6PfSHUCpD2pfk4Jb0Yk50OzEu36CA==
-length: 2905
+edSignature: y0u6j7YGCXRiR0FVgLwHkeNytLf7yLZHT/WsRP3LNxvOhynUkE+LxsoLpaC55URYEzacTTjJm2TbNfZTiF6VBg==
+length: 3372
 -->

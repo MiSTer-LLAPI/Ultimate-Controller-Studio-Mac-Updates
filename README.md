@@ -19,7 +19,7 @@ Version 0.16 and the inactive 0.17 build 17.1 require an initial manual installa
 
 Sparkle verifies both the feed and update archives before installation. The feed is signed and bound to this application. Release checksums are provided alongside the downloads. Signing keys and credentials are not stored in this repository.
 
-The update service uses HTTPS to check this public channel and fetch a selected application archive. Controller reports and calibration profiles are not included in update requests. The app preserves saved profiles in Application Support and postpones an update restart during specified active operations or while an input recording remains unexported.
+The update service uses HTTPS to check this public channel and fetch a selected application archive. Controller reports and calibration profiles are not included in update requests. Saved profiles remain in Application Support. From build 17.3, the guarded update-restart path also reviews unsaved Mapping Studio profiles and VMU artwork/animations, alongside input recordings and specified active operations. Save VMU/mapping work manually before updating from build 17.2. This is not a general Quit or crash-recovery mechanism.
 
 ## Documentation and notices
 
