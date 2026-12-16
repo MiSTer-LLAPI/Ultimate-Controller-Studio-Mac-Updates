@@ -6,23 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.ultimatemister.controllerstudio</sparkle:bundleIdentifier>
         <item>
             <title>0.17.0</title>
-            <pubDate>Wed, 16 Dec 2026 08:18:42 +0000</pubDate>
+            <pubDate>Wed, 16 Dec 2026 08:58:48 +0000</pubDate>
             <link>https://ultimatemister.com/tutorials/ultimate-controller-studio-mac-user-manual/</link>
             <sparkle:channel>preview</sparkle:channel>
-            <sparkle:version>17.12</sparkle:version>
+            <sparkle:version>17.13</sparkle:version>
             <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.12 preview
-- Adapters → Firmware Studio → Raphnet XTREME now supports capturing a passive USB baseline, comparing a second manually triggered USB snapshot, and copying both observations and timestamps.
-- Differences between normal Raphnet and Atmel DFU USB descriptors are classified conservatively; matching port IDs do not prove physical continuity or recovery.
-- Eight new regression tests cover observed changes, registry failures and ambiguity. Hardware flashing stays locked.
-- Original Raphnet 3.6.1 and private XTREME 3.6.2 experimental firmware downloads remain unchanged.
+            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.13 preview
+- Adapters → Firmware Studio now uses a shared, test-covered read-only classifier for imported Raphnet Intel HEX files.
+- Recognizes exact upstream original 3.6.1 and private experimental XTREME 3.6.2-xtreme.1 by pinned SHA-256 plus strict Intel HEX checks and bounded application-region inspection.
+- Distinguishes unknown but structurally valid files, malformed SHA-256 and out-of-region data. Even matched files are **not physically qualified**; hardware flashing is disabled.
+- Both real release HEX files were successfully inspected offline. Firmware installation still requires independent DFU and recovery validation.
 ]]></description>
-            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.12/UltimateControllerStudio-0.17.0-build17.12-arm64.zip" length="5260638" type="application/octet-stream" sparkle:edSignature="E8H2JDpbqEVYSirETlJBIDeeTqK1Rb8dz/bHlezDzfZ7Fds98SslcmU+Hg4CHB//cm4+BXNBo79gDG3nh0b5Bg=="></enclosure>
+            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.13/UltimateControllerStudio-0.17.0-build17.13-arm64.zip" length="5265252" type="application/octet-stream" sparkle:edSignature="2DlIcPSqFGQ5VsYYGRpWAM2Gw2KHXXGiQrYa6BnwoR5aiQTCZnzB0Xct8pF0EK1Xs2XBZVwUf51/o9JGYvN3Bg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: c/v0s7kn2aw5xVWq5mSnIAz4xrj2K+lzllTWvz1sPnYSAObUeIsxUJd7g/Aj8UAcKoBOyIywOjTuCimhxmgQDQ==
-length: 2191
+edSignature: d3kgu4FQKbqtSgSCKhhjJiaVkzMo5X4+o2099HYHUP5uc71BR9x5s0Zcp+KWZ3F1a2dfvCfxw9rJemY1eYJGCA==
+length: 2243
 -->
