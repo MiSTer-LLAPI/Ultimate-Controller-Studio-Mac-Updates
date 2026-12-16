@@ -6,23 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.ultimatemister.controllerstudio</sparkle:bundleIdentifier>
         <item>
             <title>0.17.0</title>
-            <pubDate>Tue, 15 Dec 2026 21:04:36 +0000</pubDate>
+            <pubDate>Wed, 16 Dec 2026 08:01:13 +0000</pubDate>
             <link>https://ultimatemister.com/tutorials/ultimate-controller-studio-mac-user-manual/</link>
             <sparkle:channel>preview</sparkle:channel>
-            <sparkle:version>17.9</sparkle:version>
+            <sparkle:version>17.10</sparkle:version>
             <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.9 preview
-- Raphnet Firmware Studio lists original 3.6.1 and experimental XTREME 3.6.2-xtreme.1 separately, with direct download links and SHA-256 inspection.
-- Both download links remain accessible when offline from the adapter or using Simulation; live queries remain disabled in Simulation.
-- Experimental download requires access to the private RetroShopPT repository.
-- Flash remains locked: original firmware communication was restored after the DFU request, but bootloader enumeration is not qualified.
+            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.10 preview
+- Read-only Raphnet/DFU detector now checks both USB identity families in a single IOKit snapshot, distinguishes USB scan failure from no connected device, and detects multiple or conflicting candidates.
+- Original 3.6.1 and experimental XTREME 3.6.2-xtreme.1 downloads remain distinct.
+- Safety logic has unit-test coverage; firmware flashing stays disabled until physical DFU and recovery procedures are independently qualified.
 ]]></description>
-            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.9/UltimateControllerStudio-0.17.0-build17.9-arm64.zip" length="5229137" type="application/octet-stream" sparkle:edSignature="UuSqXoJq2k+VIQRc42Iox09qNogGkO0cSqjNcnLJwzODm42ifSv+uUxT6ZZXStgbkoAUw8SN1f8zZztZ2qlIDw=="></enclosure>
+            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.10/UltimateControllerStudio-0.17.0-build17.10-arm64.zip" length="5237700" type="application/octet-stream" sparkle:edSignature="4Ou+vtYhKoC9rpuxim3yELnzHx6wv4rDO8DkoJTm6Mf9TAav6DUk4gxLz6SQE+l5ULwCcXsrQ7qvLkIy3pjLAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rOLyzuBJDhIGchiPJSNImkexe2J7JcUdVzOZjR1kKqt8a8k4vN2qsqoheLwqdeR9QsZxbLrN+kXQj1jgdOoqAg==
-length: 2112
+edSignature: 4OuqA3t9VTDo4zh46uSkbnOCEhydnGZcPNI33f2wRSqP6e/MZRwbF0UXPHks1nFX+JZ9MdrAX5aBwStUhLdrCw==
+length: 2047
 -->
