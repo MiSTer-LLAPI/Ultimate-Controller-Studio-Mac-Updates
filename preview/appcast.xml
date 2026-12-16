@@ -6,23 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.ultimatemister.controllerstudio</sparkle:bundleIdentifier>
         <item>
             <title>0.17.0</title>
-            <pubDate>Wed, 16 Dec 2026 08:10:02 +0000</pubDate>
+            <pubDate>Wed, 16 Dec 2026 08:18:42 +0000</pubDate>
             <link>https://ultimatemister.com/tutorials/ultimate-controller-studio-mac-user-manual/</link>
             <sparkle:channel>preview</sparkle:channel>
-            <sparkle:version>17.11</sparkle:version>
+            <sparkle:version>17.12</sparkle:version>
             <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.11 preview
-- Adapters → Firmware Studio → Raphnet XTREME adds a copyable, UTC-timestamped, read-only USB diagnostic report with candidate counts and USB port location IDs.
-- Scan failures are distinguished from absence, and multiple application/DFU candidates are explicitly flagged. No USB serial numbers or controller input data are copied.
-- Five new regression tests verify the report's classifications and formatting. Both original 3.6.1 and experimental XTREME 3.6.2-xtreme.1 firmware downloads remain available.
-- The adapter is currently not detected on the test Mac. Firmware flashing remains locked pending approved physical DFU and recovery validation.
+            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.12 preview
+- Adapters → Firmware Studio → Raphnet XTREME now supports capturing a passive USB baseline, comparing a second manually triggered USB snapshot, and copying both observations and timestamps.
+- Differences between normal Raphnet and Atmel DFU USB descriptors are classified conservatively; matching port IDs do not prove physical continuity or recovery.
+- Eight new regression tests cover observed changes, registry failures and ambiguity. Hardware flashing stays locked.
+- Original Raphnet 3.6.1 and private XTREME 3.6.2 experimental firmware downloads remain unchanged.
 ]]></description>
-            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.11/UltimateControllerStudio-0.17.0-build17.11-arm64.zip" length="5246857" type="application/octet-stream" sparkle:edSignature="WOU0sb/1kPmDRKBR/NGFJuj/kJb6A4Fn5ZBA4fgcRNut71hotETdPG0xUPDgx8facruwJ0q5sxF0kxzhJtB2AQ=="></enclosure>
+            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.12/UltimateControllerStudio-0.17.0-build17.12-arm64.zip" length="5260638" type="application/octet-stream" sparkle:edSignature="E8H2JDpbqEVYSirETlJBIDeeTqK1Rb8dz/bHlezDzfZ7Fds98SslcmU+Hg4CHB//cm4+BXNBo79gDG3nh0b5Bg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nVCsrmewKG4sZtz31B8w5vlnUVA9a8Hf4K7WD2mAHn32cyDV4LL11QMy5jlrAsLcLqDL4fR5rbRrrBnc7gMGCA==
-length: 2273
+edSignature: c/v0s7kn2aw5xVWq5mSnIAz4xrj2K+lzllTWvz1sPnYSAObUeIsxUJd7g/Aj8UAcKoBOyIywOjTuCimhxmgQDQ==
+length: 2191
 -->
