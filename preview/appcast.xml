@@ -6,22 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.ultimatemister.controllerstudio</sparkle:bundleIdentifier>
         <item>
             <title>0.17.0</title>
-            <pubDate>Wed, 16 Dec 2026 08:01:13 +0000</pubDate>
+            <pubDate>Wed, 16 Dec 2026 08:10:02 +0000</pubDate>
             <link>https://ultimatemister.com/tutorials/ultimate-controller-studio-mac-user-manual/</link>
             <sparkle:channel>preview</sparkle:channel>
-            <sparkle:version>17.10</sparkle:version>
+            <sparkle:version>17.11</sparkle:version>
             <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.10 preview
-- Read-only Raphnet/DFU detector now checks both USB identity families in a single IOKit snapshot, distinguishes USB scan failure from no connected device, and detects multiple or conflicting candidates.
-- Original 3.6.1 and experimental XTREME 3.6.2-xtreme.1 downloads remain distinct.
-- Safety logic has unit-test coverage; firmware flashing stays disabled until physical DFU and recovery procedures are independently qualified.
+            <description sparkle:format="markdown"><![CDATA[# Ultimate Controller Studio 0.17.0 — build 17.11 preview
+- Adapters → Firmware Studio → Raphnet XTREME adds a copyable, UTC-timestamped, read-only USB diagnostic report with candidate counts and USB port location IDs.
+- Scan failures are distinguished from absence, and multiple application/DFU candidates are explicitly flagged. No USB serial numbers or controller input data are copied.
+- Five new regression tests verify the report's classifications and formatting. Both original 3.6.1 and experimental XTREME 3.6.2-xtreme.1 firmware downloads remain available.
+- The adapter is currently not detected on the test Mac. Firmware flashing remains locked pending approved physical DFU and recovery validation.
 ]]></description>
-            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.10/UltimateControllerStudio-0.17.0-build17.10-arm64.zip" length="5237700" type="application/octet-stream" sparkle:edSignature="4Ou+vtYhKoC9rpuxim3yELnzHx6wv4rDO8DkoJTm6Mf9TAav6DUk4gxLz6SQE+l5ULwCcXsrQ7qvLkIy3pjLAA=="></enclosure>
+            <enclosure url="https://github.com/MiSTer-LLAPI/Ultimate-Controller-Studio-Mac-Updates/releases/download/v0.17.0-dev.11/UltimateControllerStudio-0.17.0-build17.11-arm64.zip" length="5246857" type="application/octet-stream" sparkle:edSignature="WOU0sb/1kPmDRKBR/NGFJuj/kJb6A4Fn5ZBA4fgcRNut71hotETdPG0xUPDgx8facruwJ0q5sxF0kxzhJtB2AQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4OuqA3t9VTDo4zh46uSkbnOCEhydnGZcPNI33f2wRSqP6e/MZRwbF0UXPHks1nFX+JZ9MdrAX5aBwStUhLdrCw==
-length: 2047
+edSignature: nVCsrmewKG4sZtz31B8w5vlnUVA9a8Hf4K7WD2mAHn32cyDV4LL11QMy5jlrAsLcLqDL4fR5rbRrrBnc7gMGCA==
+length: 2273
 -->
